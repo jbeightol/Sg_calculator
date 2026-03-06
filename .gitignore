@@ -1,3 +1,13 @@
+# Xcode / Swift
+xcuserdata/
+*.xcworkspace
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+.build/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
